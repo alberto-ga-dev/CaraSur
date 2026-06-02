@@ -1,0 +1,124 @@
+
+.filters-sidebar {
+    position: -webkit-sticky;
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 80vh;
+    width: 25%;
+    z-index: 2;
+    background-color: #fff;
+    
+    border-right: solid 2px #235371;
+    border-bottom: solid 2px #235371;
+    box-shadow: 10px 0 15px rgba(0, 0, 0, 0.5); 
+}
+
+
+.filters-sidebar > div{
+    width: 100%;
+    height: 100%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+
+.filters-sidebar > div button{
+    position: absolute;
+    width: 40px;
+    height: 60px;
+    background-color: #235371;
+    top:calc(50% - 60px);
+    right: -20px;
+    margin: auto;
+    border-radius: 15px;
+    border: none;
+}
+
+.filters-sidebar > div .close-sidebar:hover{
+    background-color: #1c4158;
+}
+
+
+
+.filters-sidebar > div button img{
+    width: 100%;
+    height: 100%;
+    transform: scaleX(-1)
+}
+
+.filters-sidebar > div > div {
+    margin-top: 10px;
+    width: 80%;
+    height: 60px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: flex-start;
+}
+
+.filters-sidebar > div > div label{
+    position: absolute;
+    top: 12px;
+    left: 10px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: #235371;
+}
+
+.filters-sidebar > div > div select{
+    width: 100%;
+    height: 40px;
+    padding-left: 5px;
+    padding-top: 15px;
+    border-radius: 15px;
+    border-width: 1px;
+    color: #969696;
+    background-color: #f7f7f7;
+}
+
+.filters-sidebar > div > div select::-webkit-scrollbar {
+    width: 5px; 
+}
+
+.filters-sidebar > div > div select::-webkit-scrollbar-track {
+    background: #fff; 
+}
+
+.filters-sidebar > div > div select::-webkit-scrollbar-thumb:hover {
+    background: #235371 
+}
+
+
+@media (max-width: 768px) {
+
+    .filters-sidebar {
+        width: 90%;
+
+    }
+
+    .filters-sidebar div button{
+        width: 30px;
+        height: 40px;
+        right: -15px;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1024px)  {
+
+    .filters-sidebar {
+        width: 90%;
+
+    }
+
+    .filters-sidebar div button{
+        width: 40px;
+        height: 60px;
+        right: -20px;
+    }
+
+}

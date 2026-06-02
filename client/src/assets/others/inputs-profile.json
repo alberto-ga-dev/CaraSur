@@ -1,0 +1,203 @@
+{
+    "accountDetails": [
+        {
+            "inputKey": "email",
+            "inputType":"email",
+            "placeholder": {
+                "es": "Correo eléctronico",
+                "en": "Email"
+            },
+            "error": {
+                "es": "Correo eléctronico es requerido",
+                "en": "Email is required"
+            }
+        },
+        {
+            "inputKey": "password",
+            "inputType":"password",
+            "placeholder": {
+                "es": "Contraseña",
+                "en": "Password"
+            },
+            "error": {
+                "es": "Contraseña es requerida",
+                "en": "Password is required"
+            }
+        },
+        {
+            "inputKey": "password-repeat",
+            "inputType":"password",
+            "placeholder": {
+                "es": "Contraseña",
+                "en": "Password"
+            },
+            "error": {
+                "es": "Contraseña es requerida",
+                "en": "Password is required"
+            }
+        }
+    ],
+    "userDetails": [
+        {
+            "inputKey": "name",
+            "inputType":"text",
+            "placeholder": {
+                "es": "Nombre",
+                "en": "Name"
+            },
+            "error": {
+                "es": "Nombre es requerido",
+                "en": "Name is required"
+            }
+        },
+        {
+            "inputKey": "surname",
+            "inputType":"text",
+            "placeholder": {
+                "es": "Apellidos",
+                "en": "Surname"
+            },
+            "error": {
+                "es": "Apellidos son requeridos",
+                "en": "Surname is required"
+            }
+        },
+        {
+            "inputKey": "id",
+            "inputType":"text",
+            "placeholder": {
+                "es": "DNI/NIE",
+                "en": "DNI/NIE"
+            },
+            "error": {
+                "es": "DNI/NIE es requerido",
+                "en": "DNI/NIE is required"
+            }
+        },
+        {
+            "inputKey": "idPhoto",
+            "inputType":"image",
+            "placeholder": {
+                "es": "Foto DNI/NIE",
+                "en": "Photo DNI/NIE"
+            },
+            "error": {
+                "es": "DNI/NIE es requerido",
+                "en": "DNI/NIE is required"
+            }
+        },
+        {
+            "inputKey": "postal",
+            "inputType":"number",
+            "placeholder": {
+                "es": "Código postal",
+                "en": "Postal Code"
+            },
+            "error": {
+                "es": "Dirección postal es requerida",
+                "en": "Postal code is required"
+            }
+        },
+        {
+            "inputKey": "phone",
+            "inputType":"tel",
+            "placeholder": {
+                "es": "Teléfono",
+                "en": "Thelephone"
+            },
+            "error": {
+                "es": "Número de teléfono es requerido",
+                "en": "Telephone is required"
+            }
+        },
+        {
+            "inputKey": "UC3MStudent",
+            "inputType":"uc3m-student",
+            "placeholder": {
+                "es": "Estudiante UC3M",
+                "en": "UC3M Student"
+            },
+            "error": {
+                "es": "Estudiante UC3M es requerido",
+                "en": "UC3M student is required"
+            }
+        }
+
+    ],
+
+    "userOptionalDetails": [
+        {
+            "inputKey": "gender",
+            "inputType":"gender",
+            "placeholder": {
+                "es": "Género (opcional)",
+                "en": "Gender (optional)"
+            },
+            "error":""
+        },
+        {
+            "inputKey": "birthdate",
+            "inputType":"date",
+            "placeholder": {
+                "es": "Fecha de nacimiento (opcional)",
+                "en": "Birthdate (optional)"
+            },
+            "error":""
+        },
+        {
+            "inputKey": "country",
+            "inputType":"country",
+            "placeholder": {
+                "es": "País de origen (opcional)",
+                "en": "Country of origin (optional)"
+            },
+            "error":""
+        },
+        {
+            "inputKey": "student",
+            "inputType":"student",
+            "placeholder": {
+                "es": "Estudiante (opcional)",
+                "en": "Student (optional)"
+            },
+            "error":""
+        },
+        {
+            "inputKey": "sports",
+            "inputType":"sports",
+            "placeholder": {
+                "es": "Deportes que te interesa (opcional)",
+                "en": "Sports you're interested in (optional)"
+            },
+            "error":""
+        }
+
+    ],
+
+    "preferences": [
+        {
+            "inputKey": "language",
+            "inputType":"language",
+            "placeholder": {
+                "es": "Idioma",
+                "en": "Language"
+            },
+            "error": {
+                "es": "Idioma es requerido",
+                "en": "Language is required"
+            }
+        },
+        {
+            "inputKey": "theme",
+            "inputType":"theme",
+            "placeholder": {
+                "es": "Tema",
+                "en": "Theme"
+            },
+            "error": {
+                "es": "Tema es requerido",
+                "en": "Theme is required"
+            }
+        }
+    ]
+}

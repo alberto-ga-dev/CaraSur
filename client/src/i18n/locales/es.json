@@ -1,0 +1,376 @@
+{
+    "menu": {
+      "home": "INICIO",
+      "activities": "ACTIVIDADES",
+      "equipment": "MATERIAL",
+      "contact": "CONTACTO",
+      "loginArea1": "ÁREA DE ",
+      "loginArea2": "SOCIOS",
+      "loginArea": "ÁREA DE SOCIOS"
+    },
+
+    "menuLogged" : {
+      "profile": "PERFIL",
+      "loans": "PRÉSTAMOS",
+      "admin": "ADMINISTRADOR",
+      "logout": "CERRAR SESIÓN"
+    },
+
+    "notifications": {
+      "title": "Notificaciones",
+      "text": "No hay ninguna notificación"
+    },
+
+    "footer" : {
+      "menu": "MENÚ",
+      "home": "Inicio",
+      "activities": "Actividades",
+      "equipment": "Material",
+      "contact": "Contacto",
+      "loginArea": "Área de socios",
+      "privacy": "Privacidad",
+      "regulations": "Normativa",
+      "cookies": "Cookies",
+      "social": "REDES"
+
+    },
+
+    "home": {
+      "primarySection": {
+        "partner": "HAZTE SOCIO"
+      },
+      "separator": {
+        "text1":"¿Te interesan los",
+        "text2":"deportes de montaña?",
+        "text3": "Bienvenido, "
+      },
+      "descriptionSection":{
+        "title": "Asocición deportiva CaraSur UC3M.",
+        "text1": "Un punto de encuentro y colaboración de personas amantes de",
+        "text2": "la montaña y la naturaleza."
+      },
+      "activitiesTitleSection":{
+        "title": "ACTIVIDADES",
+        "activity1": "Trekking",
+        "activity2": "Montañismo",
+        "activity3": "Alpinismo",
+        "activity4": "Escalada",
+        "activity5": "BTT",
+        "activity6": "Senderismo"
+      },
+      "privilegesSection":{
+        "title1":"¿Te animas a ser",
+        "title2": "miembro de CaraSur?",
+        "title3": "Socio Estándar",
+        "price1": "10",
+        "price2": "€",
+        "price3": "/año",
+        "privilege1": "Acceso a el portal de socio.",
+        "privilege2": "Préstamo del material del club.",
+        "privilege3": "Participación en actividades realizadas por el club.",
+        "privilege4": "Acceso a libros didácticos y guías de escalada.",
+        "privilege5": "Conocer gente con interés en deportes de montaña.",
+        "partner": "HAZTE SOCIO"
+      },
+      "activitiesSection" :{
+        "title1": "Consulta las",
+        "title2": "actividades",
+        "link": "Ver todas las actividades",
+        "action": "Ir"
+      },
+      "equipmentSection":{
+        "title1": "Alquiler de",
+        "title2": "material",
+        "button": "Acceso al portal de alquiler"
+      },
+      "contactSection":{
+        "title1":"Conoce",
+        "title2": "nuestro club",
+        "subtitle1": "Puedes contactar con nosotros:",
+        "subtitle2": "Puedes visitarnos:",
+        "information" : {
+          "title1": "Correo:",
+          "text1": "carasur@uc3m.es",
+          "title2": "Dirección:",
+          "text2": "Escuela Politécnica Superior, Avda. de la Universidad, 30. 28911 Leganés (Madrid) España.",
+          "title3": "Edificio:",
+          "text3": "Sabatini.",
+          "title4": "Despacho:",
+          "text4": "2.3.D.02B."
+        }
+      }
+    },
+
+    "login": {
+      "title": "INICIO SESIÓN",
+      "signup1": "No tienes cuenta todavía.",
+      "signup2": "Regístrate ahora",
+      "google": "Iniciar sesión con Google",
+      "separator": "o",
+      "action": "Iniciar sesión",
+      "forgot": "¿Has olvidado tu contraseña?",
+      "failed1": "El correo o la contraseña son incorrectos",
+      "failed2": "Se ha producido un error"
+    },
+
+    "signup": {
+      "title": "REGISTRO",
+      "login1": "Ya tienes cuenta.",
+      "login2": "Inicia Sesión",
+      "google": "Registrarse con Google",
+      "separator": "o",
+      "action": "Registrarse",
+      "forgot": "¿Has olvidado tu contraseña?",
+      "success": "Se ha completado el registro",
+      "failed": "Ha ocurrido un error, registro rechazado"
+    },
+
+    "form": {
+      "optional": "Información Adicional",
+      "uc3m-student": {
+        "yes": "Sí",
+        "no": "No"
+      },
+      "gender": {
+        "man": "Hombre",
+        "woman": "Mujer",
+        "other": "Otro",
+        "notAnswer": "Prefiero no contestar"
+      },
+      "student": {
+        "yes": "Sí",
+        "no": "No",
+        "notAnswer": "Prefiero no contestar"
+      },
+      "sports": {
+        "climbing": "Escalada",
+        "hiking": "Senderismo",
+        "alpinism": "Alpinismo",
+        "ski": "Esquí",
+        "cannoying": "Piragüismo",
+        "cycling": "Ciclismo",
+        "notAnswer": "Prefiero no contestar"
+      },
+
+      "theme": {
+        "light": "Claro"
+      }
+    },
+
+    "breadcrums":{
+      "home": "Inicio",
+      "profile": "Perfil",
+      "activities": "Actividades",
+      "equipment": "Material",
+      "loans": "Préstamos",
+      "admin": "Administrador",
+      "new": "Nueva",
+      "settings": "Ajustes",
+      "users": "Usuarios",
+      "notifications": "Notificaciones"
+    },
+
+    "profile": {
+      "action": "Cambiar",
+      "title1": "Detalles de cuenta",
+      "title2": "Detalles del usuario",
+      "title3": "Detalles opcionales",
+      "title4": "Preferencias",
+      "email": "Correo electrónico",
+      "password": "Contraseña",
+      "name": "Nombre",
+      "surname": "Apellidos",
+      "id": "DNI/NIE",
+      "telephone": "Teléfono",
+      "postal": "Dirección postal",
+      "UC3MStudent": "Estudiante UC3M",
+      "gender": "Sexo",
+      "birthdate": "Fecha de nacimiento",
+      "country": "País de origen",
+      "student": "Estudiante",
+      "sports": "Deportes que te interesan",
+      "language": "Idioma",
+      "theme": "Tema",
+      "adminEmail": "Correo de administrador",
+      "billing" : "Cuenta",
+      "pay": "Último pago",
+      "expirationDate": "Fecha de expiración",
+      "ok": "Todo ha salido correctamente",
+      "failed": "Se ha producido un error",
+      "renew": "Renovar suscripción"
+      
+    },
+
+    "loans": {
+      "quantity": "Cantidad",
+      "date1": "Fecha del préstamo",
+      "date2": "Fecha de devolución"
+    },
+
+    "activities": {
+      "title": "ACTIVIDADES",
+      "filtersBar": {
+        "search": "Introduzca una actividad",
+        "date": "A partir de",
+        "difficulty":"Dificultad",
+        "option1": "Todas",
+        "option2": "Principiante",
+        "option3": "Intermedio",
+        "option4": "Experto"
+      },
+      "activities": {
+        "button": "Inscripción",
+        "months": "ENE,FEB,MAR,ABR,MAY,JUN,JUL,AGO,SEP,OCT,NOV,DIC"
+      },
+      "asideSection":{
+        "title1":"¿Quieres realizar alguna",
+        "title2":"actividad?",
+        "button": "Proponer una actividad",
+        "calendar": "L,M,X,J,V,S,D"
+      }
+    },
+
+    "activity": {
+      "difficulty": "Dificultad",
+      "description": "Descripción",
+      "whats1": "Unete al",
+      "whats2": "chat",
+      "whats3": "de la actividad",
+      "drive1": "Accede a las",
+      "drive2": "fotos",
+      "drive3": "de la actividad",
+      "suscribe": "Inscribirse",
+      "unsuscribe": "Desinscribirse"
+    },
+
+    "newActivity": {
+      "text1": "Nota",
+      "text2": "la actividad propuesta necesitan una aprobación por la Junta Directiva. Cuando se realice la aprobación se le notificará.",
+      "action": "Proponer actividad"
+    },
+
+    "equipment": {
+      "title": "ALQUILER DE MATERIAL",
+      "filtersSidebar": {
+        "search": "Introduzca un producto",
+        "type": "Tipo de producto",
+        "size": "Talla",
+        "state": "Estado del producto",
+        "category": "Categoria",
+        "all": "Todas"
+      },
+      "available": "Disponibles",
+      "confirm": "Confirmar",
+      "keys" : {
+        "object": "Nombre", 
+        "model": "Modelo", 
+        "description": "Descripción", 
+        "size": "Talla", 
+        "length": "Medidas", 
+        "condition": "Condición", 
+        "available": "Disponibles", 
+        "category": "Categoría"
+      },
+      "ok": "Todo ha salido correctamente. Se te notificará por correo",
+      "failed": "Se ha producido un error"
+    },
+
+    "admin": {
+      "capability1": "Ajustes de administrador",
+      "capability2": "Gestión de usuarios",
+      "capability3": "Gestion de material",
+      "capability4": "Gestión de préstamos",
+      "capability5": "Gestión de actividades",
+      "capability6": "Gestion de notificaciones"
+
+    },
+
+    "adminSettings": {
+      "title1":"Detalles de cuenta",
+      "title2":"Detalles de facturación",
+      "title3":"Añadir administradores",
+      "action": "Cambiar",
+      "search": "Introduce un correo de un usuario"
+    },
+
+    "adminUsers": {
+      "title1":"Detalles de cuenta",
+      "title2":"Detalles del usuario",
+      "title3":"Detalles opcionales",
+      "title4":"Pagos",
+      "search": "Introduce un correo de un usuario",
+      "error": "El usuario no existe"
+    },
+
+    "adminEquipment": {
+      "title": "Añadir productos",
+      "addProduct": {
+        "name": "Nombre del producto",
+        "name-placeholder": "Introduce el nombre del producto",
+        "desc": "Descripción del producto",
+        "desc-placeholder": "Introduce una descripción del producto",
+        "brand": "Marca del producto",
+        "brand-placeholder": "Introduce la marca del producto",
+        "state": "Estado del producto",
+        "state-placeholder": "Introduce el estado del producto",
+        "category": "Categoría del producto",
+        "category-placeholder": "Introduce la categoría del producto",
+        "size": "Talla",
+        "measurements": "Tamaño/Longitud",
+        "quantity": "Cantidad",
+        "available": "Disponibles",
+        "photo": "Foto del producto",
+        "add": "Añadir producto",
+        "ok": "Todo ha salido correctamente",
+        "failed": "Se ha producido un error"
+      }
+    },
+
+    "adminLoans": {
+      "title1": "Pendientes",
+      "title2": "Tramitadas",
+      "column1":"Producto",
+      "quantity": "Cantidad",
+      "column2":"Usuario",
+      "column3":"Fecha Préstamo",
+      "column4":"Fecha Retorno",
+      "decline": "Rechazar",
+      "accept": "Aceptar",
+      "pending": "Pendiente"
+    },
+
+    "adminActivities": {
+      "aprove": "Aprobar",
+      "seeMore": "Ir",
+      "decline": "Rechazar"
+    },
+
+    "adminNotifications": {
+      "title": "Enviar notificaciones",
+      "message": "Mensaje",
+      "placeholder": "Introduce el mensaje de la notificación.",
+      "send": "Enviar",
+      "error" : "Por favor, seleccione usuarios y escriba un mensaje.",
+      "ok": "Todo ha salido correctamente",
+      "all": "Todos",
+      "failed": "Se ha producido un error"
+    },
+
+    "formErrors": {
+      "password": {
+        "minLength": "La clave debe tener al menos 8 caracteres",
+        "letters": "La clave debe contener al menos una letra",
+        "special":"La clave debe contener al menos un número y un caracter especial",
+        "repeat": "Las claves deben coincidir"
+      },
+      "email": "Este correo ya esta en uso",
+      "id":"No cumple con el formato DNI/NIE",
+      "postal":"No cumple con el formato de código postal",
+      "telephone":"No cumple con el formato de télefono",
+      "billing": "No cumple con el formato de cuenta bancaria en España",
+      "general": "Este campo es requerido"
+    }
+
+
+
+}

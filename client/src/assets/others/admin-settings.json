@@ -1,0 +1,32 @@
+{
+    "admin-account-popup": [
+        {
+            "inputKey": "email",
+            "inputType":"email",
+            "placeholder": {
+                "es": "Correo eléctronico",
+                "en": "Email"
+            },
+            "error": {
+                "es": "Correo eléctronico es requerido",
+                "en": "Email is required"
+            }
+        }
+    ],
+    "admin-billing-popup": [
+        {
+            "inputKey": "billing-account",
+            "inputType":"text",
+            "placeholder": {
+                "es": "Cuenta de facturación",
+                "en": "Billing account"
+            },
+            "error": {
+                "es": "Cuenta de facturación es requerida",
+                "en": "Billing is required"
+            }
+        }
+
+    ]
+    
+}

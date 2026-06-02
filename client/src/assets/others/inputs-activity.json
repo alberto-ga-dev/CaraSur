@@ -1,0 +1,59 @@
+[
+    {
+        "inputKey": "activity-title",
+        "inputType":"text",
+        "placeholder": {
+                "es": "Titulo de la actividad",
+                "en": "Activity title"
+            },
+        "error": {
+                "es": "Título es requerida",
+                "en": "Title is required"
+        }
+    },
+    {
+        "inputKey": "activity-datetime",
+        "inputType":"datetime-local",
+        "placeholder":"",
+        "error": {
+                "es": "Fecha y hora son requeridos",
+                "en": "Datetime is required"
+        }
+    },
+    {
+        "inputKey": "activity-description",
+        "inputType":"text",
+        "placeholder": {
+                "es": "Descripción de la actividad",
+                "en": "Activity description"
+            },
+        "error": {
+                "es": "Descripción es requerida",
+                "en": "Description is required"
+        }
+    },
+    {
+        "inputKey": "activity-difficulty",
+        "inputType":"activity-difficulty",
+        "placeholder": {
+                "es": "Dificultad de la actividad",
+                "en": "Activity difficulty"
+            },
+        "error": {
+                "es": "Dificultad es requerida",
+                "en": "Difficulty is required"
+        }
+    },
+    {
+        "inputKey": "activity-group",
+        "inputType":"url",
+        "placeholder": {
+                "es": "Enlace grupo del whatsapp de la actividad",
+                "en": "Activity whatsapp group link"
+            },
+        "error": {
+                "es": "Enlace es requerido",
+                "en": "Link is required"
+        }
+    }
+]

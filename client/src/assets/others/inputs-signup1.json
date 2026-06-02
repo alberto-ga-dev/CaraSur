@@ -1,0 +1,38 @@
+[
+    {
+        "inputKey": "email",
+        "inputType":"email",
+        "placeholder": {
+            "es": "Correo eléctronico",
+            "en": "Email"
+        },
+        "error": {
+            "es": "Correo eléctronico es requerido",
+            "en": "Email is required"
+        }
+    },
+    {
+        "inputKey": "password",
+        "inputType":"password",
+        "placeholder": {
+            "es": "Contraseña",
+            "en": "Password"
+        },
+        "error": {
+            "es": "Contraseña es requerida",
+            "en": "Password is required"
+        }
+    },
+    {
+        "inputKey": "password-repeat",
+        "inputType":"password",
+        "placeholder": {
+            "es": "Contraseña",
+            "en": "Password"
+        },
+        "error": {
+            "es": "Contraseña es requerida",
+            "en": "Password is required"
+        }
+    }
+]
